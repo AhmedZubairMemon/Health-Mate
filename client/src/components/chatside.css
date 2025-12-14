@@ -1,0 +1,103 @@
+.chat-sidebar {
+  width: 260px;
+  background: #f4f4f6;
+  height: 100vh;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+}
+
+.new-chat-btn {
+  width: 100%;
+  padding: 12px;
+  background: #005eff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.history-section {
+  margin-top: 20px;
+}
+
+.history-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.history-item {
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 6px;
+  transition: 0.2s;
+}
+
+.history-item:hover {
+  background: #e3e7ff;
+}
+
+.history-item.active {
+  background: #cdd6ff;
+  font-weight: bold;
+}
+
+.empty {
+  color: #777;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.history-item-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dots {
+  cursor: pointer;
+  padding: 5px;
+  font-size: 18px;
+  color: #444;
+}
+
+.dots:hover {
+  background: #e3e7ff;
+  border-radius: 5px;
+}
+
+.menu {
+  position: absolute;
+  right: 0;
+  top: 35px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 5px 0;
+  width: 120px;
+  z-index: 10;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.menu p {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.menu p:hover {
+  background: #f0f0f0;
+}
+
+.history-item-wrapper input {
+  width: 120px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
